@@ -1,0 +1,20 @@
+#include<iostream>
+using namespace std;
+int main(){
+
+int firstnumber;
+int secondnumber;
+
+cout<<"Enter the first number =  ";
+cin>>firstnumber;
+
+cout<<"Enter the second number =  ";
+cin>>secondnumber;
+
+cout<<"Sum of first and second number is = "<<firstnumber+secondnumber<<endl;
+cout<<"Substract of first and second number is = "<<firstnumber-secondnumber<<endl;
+cout<<"Multiple of first and second number is = "<<firstnumber*secondnumber<<endl;
+cout<<"Division of first and second number is = "<<firstnumber/secondnumber<<endl;
+
+return 0;
+}
