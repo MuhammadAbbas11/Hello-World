@@ -1,0 +1,20 @@
+#include<iostream>
+using namespace std;
+int main(){
+cout<<"THE question is to solve this Quadratic equations 'ax^2+bx+c' ";
+int a,b,c,x,equation = 0;
+cout<<"Enter the value of 'a'  =  ";
+cin>>a;
+cout<<"Enter the value of 'b'  =  ";
+cin>>b;
+cout<<"Enter the value of 'c'  =  ";
+cin>>c;
+cout<<"Enter the value of 'x'  =  ";
+cin>>x;
+
+equation = a*x*x+b*x+c;
+cout<<" ax^2+bx+c is equal to =  "<<equation;
+cout<<endl;
+
+return 0;
+}
