@@ -1,0 +1,51 @@
+#include<iostream>
+using namespace std;
+int main(){
+int x;
+cout<<"Enter the obtained marks = ";
+cin>>x;
+int y;
+cout<<"Enter the Total marks = ";
+cin>>y;
+int percentage = x/y*100;
+if( percentage > 0){
+switch(percentage/10){
+case 1 :
+cout<<"you are fail F";
+break;
+case 2 :
+cout<<"you are fail F";
+break;
+case 3:
+cout<<"you are fail F";
+break;
+case 4 :
+cout<<"you are fail F";
+break;
+case 5:
+cout<<"you are pass E grade";
+break;
+case 6:
+cout<<"you are pass D grade";
+break;
+case 7:
+cout<<"you are pass c grade";
+break;
+case 8 :
+cout<<"You are Good student B grade";
+break;
+case 9 :
+cout<<"You are Excellent student A grade You got laptop";
+break;
+case 10 :
+cout<<"You are Exceptional student A+ grade You got laptop and cashprize";
+break;
+default:
+cout<<"Your grades are fail or enter valid percentage";
+}
+}
+else;
+cout<<"Enter valid Percentage";
+return 0;
+}
+}
